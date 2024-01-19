@@ -1,4 +1,4 @@
-The attack roll is what happens at the beginning of an attack. The math behind the attack roll happens at the moment of the attack. You don't have to do anything other than attack the creature and all of the math happens instantly.
+The attack roll is what happens at the beginning of an attack. The math behind the attack roll happens at the moment of the attack. You don't have to do anything other than attack the creature and all of the math happens instantaneously.
 
 **This is what happens each time you attack:**
 1. A [dice roll](dice-roll) of 1d20 is calculated.
