@@ -18,6 +18,7 @@ Ability Scores are similar to attributes in other rpg's. In Dungeon's and Dragon
 # Intelligence
 * Affects your [spell](spells) [attack rolls](attack-roll) with damage [spells](spells).
 * When attacking with damage [spells](spells) your [spell](spells) damage is increased by your intelligence [ability score modifier](ability-score-modifier).
+* [Bards](Bards), [paladins](paladins), [sorcerers](sorcerers) and [warlocks](warlocks) use Charisma, instead of Intelligence for [spellcasting](spellcasting) [ability score modifier](ability-score-modifier) checks.
 
 # Wisdom
 * Affects caring for an injured person. Increases [health](hit-points) restored based on [ability score modifier](ability-score-modifier).
