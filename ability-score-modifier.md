@@ -1,6 +1,6 @@
 When checking ability score modifiers use the table below.
 
-You can edit the ability score modifiers in `/proskillapi/ability-score-modifiers.yml`
+You can edit the ability score modifiers in `/promcdungeonsanddragons/ability-score-modifiers.yml`
 
 See a list of all [ability scores](ability-scores) available to players.
 
