@@ -1,5 +1,9 @@
 Ability Scores are similar to attributes in other rpg's. In Dungeon's and Dragons there are 6 ability scores.
 
+Players can have a max ability score of 20 and mobs can have a max ability score of 30.
+
+Ability score is usually based on the size of the [creature](creature).
+
 # Strength
 * Affects your [attack rolls](attack-roll) with melee [weapons](weapons).
 * When attacking with a melee weapon your attack damage is increased using your strength [ability score modifier](ability-score-modifier).
