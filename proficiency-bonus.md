@@ -34,8 +34,8 @@ Class | Proficiency Items
 [Druid](class#druid) | Light [armor](armor), medium [armor](armor), shields (druids are not able to use metal armors)
 [Fighter](class#fighter) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
 [Monk](class#monk) | simple [weapons](weapons), shortswords
-[Paladin](class#paladin) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
-[Ranger](class#ranger) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
+[Paladin](class#paladin) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons](weapons)
+[Ranger](class#ranger) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons](weapons)
 [Rogue](class#rogue) | Light [armor](armor)
 [Sorcerer](class#sorcerer) | Does not get proficiency bonus
 [Warlock](class#warlock) | Light [armor](armor), simple [weapons](weapons)
