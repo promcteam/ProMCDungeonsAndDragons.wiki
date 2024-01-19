@@ -2,6 +2,6 @@ ProMCDungeonsAndDragons is an addon plugin for ProSkiillAPI and ProRPGItems and 
 
 Required Plugins
 * ProMCDungeonsAndDragons (Still in development)
-* [ProSkillAPI](https://www.spigotmc.org/resources/proskillapi-create-custom-races-classes-skills-spells-with-an-easy-online-editor.91913/)
-* [ProRPGItems](https://www.spigotmc.org/resources/prorpgitems-most-powerful-custom-items-generator-gems-repair-drops-sets-and-more.99713/)
-* [ProMCCore](https://www.spigotmc.org/resources/promccore.93608/)
+* [ProSkillAPI](https://www.spigotmc.org/resources/proskillapi-create-custom-races-classes-skills-spells-with-an-easy-online-editor.91913/) For races, classes and spells
+* [ProRPGItems](https://www.spigotmc.org/resources/prorpgitems-most-powerful-custom-items-generator-gems-repair-drops-sets-and-more.99713/) For items like armor and weapons
+* [ProMCCore](https://www.spigotmc.org/resources/promccore.93608/) Core plugin for all our plugins
