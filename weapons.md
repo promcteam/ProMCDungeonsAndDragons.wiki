@@ -6,4 +6,4 @@ You can format weapon [properties](properties) in the file _/prorpgitems/item_st
 
 Weapon [properties](properties) can be added in the item generator editor in ProRPGItems with the command _/itemgen editor_
 
-# Simple Melee Weapons
+## Simple Melee Weapons
