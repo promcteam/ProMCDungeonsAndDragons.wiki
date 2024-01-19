@@ -4,6 +4,6 @@ The attack roll is what happens at the beginning of an attack. The math behind t
 1. A [dice roll](dice-roll) of 1d20 is calculated.
 2. Your [ability score modifier](ability-score-modifier) is added to the 1d20 result.
 3. Your [proficiency bonus](proficiency) is added to the 1d20 result.
-4. The total number from the 1d20 with any modifiers and bonuses is checked against the creatures [armor class](armor-class).
+4. The total number from the 1d20 with any modifiers and bonuses is checked against the [creatures](creature) [armor class](armor-class).
 5. If the total number from step 4 is equal to or greater than the [armor class](armor-class) of the [creature](creature) that's being attacked, then the attack is allowed.
 6. If the attack is allowed to happen, then weapon damage is rolled based on the weapon or [spell](spells) type, plus the bonus from [weapon](weapons) efficiency and any other bonuses that may apply.
