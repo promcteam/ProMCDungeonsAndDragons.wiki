@@ -15,6 +15,16 @@ Example dice roll command: _/dice 1d4_
 
 ## Dice Rolls Explained
 ### 1d4
-Based on a triangular 4 sided dice
+Based on a triangular 4 sided dice.
 ### 1d6
-This is based on a standard 6 sided dice used in most games outside of Dungeons and dragons.
+This is based on a standard 6 sided dice used in most board games outside of Dungeons and dragons.
+### 1d8
+Based on a octahedron 8 sided dice.
+### 1d10
+This is based on a 10 sided dice with the appearance of a spindle shape.
+### 1d12
+Based on a polyhedron 12 sided dice.
+### 1d12
+Based on a icosahedron 20 sided dice.
+### 1d100
+A 1d100 represents a percentage dice. The number rolled is the percent chance.
