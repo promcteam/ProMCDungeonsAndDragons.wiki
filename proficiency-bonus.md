@@ -23,3 +23,5 @@ Level | Proficiency Bonus
 18 | +6
 19 | +6
 20 | +6
+
+## Proficiency Items by Class
