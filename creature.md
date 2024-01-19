@@ -1,0 +1,1 @@
+A creature is a player or a mob. In minecraft terms a creature is an entity, but not all entities can be a creature.
