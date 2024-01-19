@@ -1,7 +1,7 @@
 Ability Scores are similar to attributes in other rpg's. In Dungeon's and Dragons there are 6 ability scores.
 
 # Strength
-* Affects your[attack rolls](attack-roll) with melee [weapons](weapons).
+* Affects your [attack rolls](attack-roll) with melee [weapons](weapons).
 * When attacking with a melee weapon your attack damage is increased using your strength [ability score modifier](ability-score-modifier).
 
 # Dexterity
