@@ -23,4 +23,4 @@ Ability Scores are similar to attributes in other rpg's. In Dungeon's and Dragon
 * Affects caring for an injured person. Increases health restored based on [ability score modifier](ability-score-modifier).
 
 # Charisma
-* [Bards](Bards), [paladins](paladins), [sorcerers](sorcerers) and [warlocks](warlocks) use Charisma as their spellcasting ability. With these classes charisma affects your spell casting with damage spells.
+* [Bards](Bards), [paladins](paladins), [sorcerers](sorcerers) and [warlocks](warlocks) use Charisma as their spellcasting ability. With these classes charisma affects your spellcasting with damage spells.
