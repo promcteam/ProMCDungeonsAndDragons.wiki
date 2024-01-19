@@ -2,7 +2,9 @@ Weapons are restricted by class and may have special [properties](properties). Y
 
 You can format weapon [properties](properties) in the file `/prorpgitems/item_stats/weapon-properties.yml` on your server. Weapon [properties](properties) can be added in the item generator editor in ProRPGItems with the command `/itemgen editor`
 
-When ProMCDungeonsAndDragons is detected on your server weapon properties will be added to ProRPGItems. ProRPGItems is required in order to use ProMCDungeonsAndDragons
+When ProMCDungeonsAndDragons is detected on your server weapon properties will be added to ProRPGItems. ProRPGItems is required in order to use ProMCDungeonsAndDragons.
+
+Range is in Minecraft blocks.
 
 ## Simple Melee Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
