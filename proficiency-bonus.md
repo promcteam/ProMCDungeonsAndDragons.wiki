@@ -4,6 +4,7 @@ Most classes have proficiency bonuses when using certain items.
 Level | Proficiency Bonus
 --- | ---
 1 | +2
+--- | ---
 2 | +2
 3 | +2
 4 | +2
