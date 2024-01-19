@@ -2,7 +2,7 @@ Ability Scores are similar to attributes in other rpg's. In Dungeon's and Dragon
 
 Ability scores are found in `/promcdungeonsanddragons/ability-scores.yml` Attributes from ProSkillAPI are compatible with ability scores from ProMCDungeonsAndDragons. When ProMCDungeonsAndDragons is detected on your server attributes will be enabled in ProSkillAPI. This is required for ProMCDungeonsAndDragons.
 
-# Ability Scores
+# Ability Scores Explained
 ## Strength
 * Affects your [attack rolls](attack-roll) with melee [weapons](weapons).
 * When attacking with a melee weapon your attack damage is increased using your strength [ability score modifier](ability-score-modifier).
