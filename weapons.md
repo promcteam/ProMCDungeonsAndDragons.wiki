@@ -19,9 +19,9 @@ When ProMCDungeonsAndDragons is detected on your server weapon properties will b
 ## Martial Melee Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
 | :---:  | :---: | :---: | :---: | :---:
-| Battleaxe | 10 gp | 1d8 slashing | 4 lb | Versatile (1d10)
+| Battleaxe | 10 gp | 1d8 slashing | 4 lb | Versatile
 
 ## Martial Ranged Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
 | :---:  | :---: | :---: | :---: | :---:
-| Club | 1 sp | 1d4 bludgeoning | 2 lb | Light
+| Heavy Crossbow | 75 gp | 1d10 piercing | 18 lb | Ammunition, heavy, two-handed
