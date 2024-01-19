@@ -1,0 +1,14 @@
+Dice rolls in ProMCDungeonsAndDragons happen in various ways. A dice roll can happen when you attack with melee weapons, ranged weapons, and spellcasting. Dice rolls are based on all sides being equal in size, which means rolling a a 20 on a 1d20 dice roll has the same chance as rolling a 1 on a 1d20 dice roll.
+
+While in a party you can use the _/dice_ command.
+
+Example dice roll command: _/dice 1d4_
+
+## Available Dice Rolls
+* ### 1d4
+* ### 1d6
+* ### 1d8
+* ### 1d10
+* ### 1d12
+* ### 1d20
+* ### 1d100
