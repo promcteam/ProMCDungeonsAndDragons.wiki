@@ -1,3 +1,7 @@
+When checking ability score modifiers use the table below.
+
+Example: If the Dexterity ability score of the player's class is 16, then you would add +3 to the [initiative](initiative) roll.
+
 Score | Modifier
 --- | ---
 1 | -5
