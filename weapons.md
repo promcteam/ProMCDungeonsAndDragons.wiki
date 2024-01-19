@@ -4,22 +4,36 @@ You can format weapon [properties](properties) in the file `/prorpgitems/item_st
 
 When ProMCDungeonsAndDragons is detected on your server weapon properties will be added to ProRPGItems. ProRPGItems is required in order to use ProMCDungeonsAndDragons.
 
+Range is in minecraft blocks
+
 ## Simple Melee Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
 | :---:  | :---: | :---: | :---: | :---:
 | Club | 1 sp | 1d4 bludgeoning | 2 lb | Light
-| Dagger | 2 gp | 1d4 piercing | 1 lb | Finesse, light, thrown
-| Greatclub | 2 sp | 1d8 bludgeoning | 10 lb | Two-handed
+| Dagger | 2 gp | 1d4 piercing | 1 lb | Finesse, light, thrown (range 6/20)
+| Greatclub | 2 sp | 1d8 bludgeoning | 10 lb | two-handed
+| Handaxe | 5 sp | 1d6 slashing | 2 lb | light, thrown (range 6/20)
+| Javelin | 5 sp | 1d6 slashing | 2 lb | thrown (range 10/40)
+| Light Hammer | 2 gp | 1d4 bludgeoning | 4 lb | light, thrown (range 6/20)
+| Mace | 5 gp | 1d6 bludgeoning | 4 lb | na
+| Quarterstaff | 2 sp | 1d6 bludgeoning | 4 lb | na
+| Quarterstaff | 4 sp | 1d8 bludgeoning | 5 lb | two-handed
+| Sickle | 1 gp | 1d4 slashing | 2 lb | light
+| Spear | 1 gp | 1d6 piercing | 3 lb | thrown (range 6/20)
+| Spear | 2 gp | 1d8 piercing | 4 lb | thrown (range 6/20), two-handed
 
 ## Simple Ranged Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
 | :---:  | :---: | :---: | :---: | :---:
-| Light Crossbow | 25 gp | 1d8 piercing | 5 lb | ammunition, Lloading, two-handed
+| Light Crossbow | 25 gp | 1d8 piercing | 5 lb | ammunition, loading, two-handed
+| Dart | 5 cp | 1d4 piercing | .25 lb | finesse, thrown (range 6/20)
+| Shortbow | 25 gp | 1d6 piercing | 2 lb | ammunition, two-handed
+| Sling | 1 sp | 1d4 bludgeoning | 0 | Ammunition (range 10/40)
 
 ## Martial Melee Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
 | :---:  | :---: | :---: | :---: | :---:
-| Battleaxe | 10 gp | 1d8 slashing | 4 lb | Versatile
+| Battleaxe | 10 gp | 1d8 slashing | 4 lb | versatile
 
 ## Martial Ranged Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
