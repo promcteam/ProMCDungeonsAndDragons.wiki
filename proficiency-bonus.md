@@ -4,7 +4,6 @@ Most classes have proficiency bonuses when using certain items.
 Level | Proficiency Bonus
 --- | ---
 1 | +2
---- | ---
 2 | +2
 3 | +2
 4 | +2
@@ -26,3 +25,7 @@ Level | Proficiency Bonus
 20 | +6
 
 ## Proficiency Items by Class
+The following table represents the items that give proficiency bonus by [class]().
+Class | Proficiency Items
+--- | ---
+[Barbarian](class#barbarian) | Shields, simple [weapons](weapons), [martial weapons](weapons#martial)
