@@ -32,3 +32,8 @@ Class | Proficiency Items
 [Bard](class#bard) | light [armor](armor), musical instruments
 [Cleric](class#cleric) | Light [armor](armor), medium [armor](armor), shields
 [Druid](class#druid) | Light [armor](armor), medium [armor](armor), shields (druids are not able to use metal armors)
+[Fighter](class#fighter) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
+[Monk](class#monk) | simple [weapons](weapons), shortswords
+[Paladin](class#paladin) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
+[Ranger](class#ranger) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
+[Rogue](class#ranger) | Light [armor](armor)
