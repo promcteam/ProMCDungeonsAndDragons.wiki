@@ -33,7 +33,14 @@ Range is in minecraft blocks
 ## Martial Melee Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
 | :---:  | :---: | :---: | :---: | :---:
-| Battleaxe | 10 gp | 1d8 slashing | 4 lb | versatile
+| Battleaxe | 10 gp | 1d8 slashing | 4 lb | na
+| Heavy Battleaxe | 20 gp | 1d10 slashing | 8 lb | two-handed
+| Flail | 10 gp | 1d8 bludgeoning | 6 lb | na
+| Glaive | 20 gp | 1d10 bludgeoning | 6 lb | heavy, reach, two-handed
+| Greataxe | 30 gp | 1d12 slashing | 7 lb | heavy, two-handed
+| Greatsword | 50 gp | 2d6 slashing | 6 lb | heavy, two-handed
+| Halberd | 20 gp | 1d10 slashing | 6 lb | heavy, reach, two-handed
+| Lance | 10 gp | 1d12 piercing | 6 lb | reach, lance
 
 ## Martial Ranged Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
