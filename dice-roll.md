@@ -12,3 +12,6 @@ Example dice roll command: _/dice 1d4_
 * [1d12](dice-roll#1d12)
 * [1d20](dice-roll#1d20)
 * [1d100](dice-roll#1d100)
+
+## Dice Rolls Explained
+### 1d4
