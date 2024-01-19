@@ -4,11 +4,24 @@ You can format weapon [properties](properties) in the file `/prorpgitems/item_st
 
 When ProMCDungeonsAndDragons is detected on your server weapon properties will be added to ProRPGItems. ProRPGItems is required in order to use ProMCDungeonsAndDragons.
 
-[Range](range) is in Minecraft blocks.
-
 ## Simple Melee Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
 | :---:  | :---: | :---: | :---: | :---:
 | Club | 1 sp | 1d4 bludgeoning | 2 lb | Light
-| Dagger | 2 gp | 1d4 piercing | 1 lb | Finesse, light, thrown ([range](range) 6/20)
+| Dagger | 2 gp | 1d4 piercing | 1 lb | Finesse, light, thrown
 | Greatclub | 2 sp | 1d8 bludgeoning | 10 lb | Two-handed
+
+## Simple Ranged Weapons
+| Weapon | Cost | Damage | Weight | [Properties](properties)
+| :---:  | :---: | :---: | :---: | :---:
+| Light Crossbow | 25 gp | 1d8 piercing | 5 lb | ammunition, Lloading, two-handed
+
+## Martial Melee Weapons
+| Weapon | Cost | Damage | Weight | [Properties](properties)
+| :---:  | :---: | :---: | :---: | :---:
+| Battleaxe | 10 gp | 1d8 slashing | 4 lb | Versatile (1d10)
+
+## Martial Ranged Weapons
+| Weapon | Cost | Damage | Weight | [Properties](properties)
+| :---:  | :---: | :---: | :---: | :---:
+| Club | 1 sp | 1d4 bludgeoning | 2 lb | Light
