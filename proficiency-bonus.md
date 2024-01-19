@@ -28,4 +28,7 @@ Level | Proficiency Bonus
 The following table represents the items that give proficiency bonus by [class]().
 Class | Proficiency Items
 --- | ---
-[Barbarian](class#barbarian) | Shields, simple [weapons](weapons), martial [weapons](weapons)
+[Barbarian](class#barbarian) | shields, simple [weapons](weapons), martial [weapons](weapons)
+[Bard](class#bard) | light [armor](armor), musical instruments
+[Cleric](class#cleric) | Light [armor](armor), medium [armor](armor), shields
+[Druid](class#druid) | Light [armor](armor), medium [armor](armor), shields (druids are not able to use metal armors)
