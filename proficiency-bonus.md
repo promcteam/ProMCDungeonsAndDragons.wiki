@@ -36,4 +36,6 @@ Class | Proficiency Items
 [Monk](class#monk) | simple [weapons](weapons), shortswords
 [Paladin](class#paladin) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
 [Ranger](class#ranger) | Light [armor](armor), medium [armor](armor), shields, simple [weapons](weapons), martial [weapons]
-[Rogue](class#ranger) | Light [armor](armor)
+[Rogue](class#rogue) | Light [armor](armor)
+[Sorcerer](class#sorcerer) | Does not get proficiency bonus
+[Warlock](class#warlock) | Light [armor](armor), simple [weapons](weapons)
