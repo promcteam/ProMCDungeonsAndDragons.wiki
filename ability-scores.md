@@ -7,7 +7,7 @@ Ability Scores are similar to attributes in other rpg's. In Dungeon's and Dragon
 # Dexterity
 * Affects your attack rolls with ranged [weapons](weapons).
 * When attacking with a ranged weapon your attack damage is increased using your dexterity [ability score modifier](ability-score-modifier).
-* If a melee weapon has the finesse [property](weapons#property), then your attack damage is increased by your dexterity [ability score modifier](ability-score-modifier).
+* If a melee weapon has the finesse [property](property), then your attack damage is increased by your dexterity [ability score modifier](ability-score-modifier).
 * Some [armor's](armor) [armor class](armor-class) is affected by your dexterity [ability score modifier](ability-score-modifier).
 
 # Constitution
