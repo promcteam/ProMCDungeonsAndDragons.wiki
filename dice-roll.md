@@ -5,10 +5,10 @@ While in a party you can use the _/dice_ command.
 Example dice roll command: _/dice 1d4_
 
 ## Available Dice Rolls
-* ### 1d4
-* ### 1d6
-* ### 1d8
-* ### 1d10
-* ### 1d12
-* ### 1d20
-* ### 1d100
+* [1d4](dice-roll#1d4)
+* [1d6](dice-roll#1d6)
+* [1d8](dice-roll#1d8)
+* [1d10](dice-roll#1d10)
+* [1d12](dice-roll#1d12)
+* [1d20](dice-roll#1d20)
+* [1d100](dice-roll#1d100)
