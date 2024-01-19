@@ -1,8 +1,8 @@
 Ability Scores are similar to attributes in other rpg's. In Dungeon's and Dragons there are 6 ability scores. Players can have a max ability score of 20 and mobs can have a max ability score of 30.
 
-Ability scores are found in `_/promcdungeonsanddragons/ability-scores.yml_`
+Ability scores are found in `/promcdungeonsanddragons/ability-scores.yml` Attributes from ProSkillAPI are compatible with ability scores from ProMCDungeonsAndDragons.
 
-Ability scores are compatible with the attributes.yml from ProSkillAPI. Attributes need to be enabled in `_/proskillapi/config.yml_` in order to use ability scores.
+When ProMCDungeonsAndDragons is detected on your server attributes will be enabled in ProSkillAPI. This is required for ProMCDungeonsAndDragons.
 
 # Strength
 * Affects your [attack rolls](attack-roll) with melee [weapons](weapons).
