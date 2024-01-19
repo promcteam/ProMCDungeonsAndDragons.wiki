@@ -16,6 +16,5 @@ Example dice roll command: _/dice 1d4_
 ## Dice Rolls Explained
 ### 1d4
 Based on a triangular 4 sided dice
-
 ### 1d6
 This is based on a standard 6 sided dice used in most games outside of Dungeons and dragons.
