@@ -4,6 +4,8 @@ You can format weapon properties in the file _/prorpgitems/item_stats/weapon-pro
 
 Weapon properties can be added in the item generator editor with the command _/itemgen editor_
 
+# Property Types
+
 * **Ammunition**: Ammunition is used to make ranged attacks and is depleted as it's used.
 * **Finesse**: With this property you can choose between using dexterity or strength for attack rolls. You have to use the same modifier for both rolls.
 * **Heavy**: Some races that are small in size will have [disadvantage](disadvantage) when using weapons with the heavy property.
