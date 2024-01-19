@@ -28,4 +28,4 @@ Level | Proficiency Bonus
 The following table represents the items that give proficiency bonus by [class]().
 Class | Proficiency Items
 --- | ---
-[Barbarian](class#barbarian) | Shields, simple [weapons](weapons), [martial weapons](weapons#martial)
+[Barbarian](class#barbarian) | Shields, simple [weapons](weapons), martial [weapons](weapons)
