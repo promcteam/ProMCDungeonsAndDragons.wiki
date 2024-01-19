@@ -2,7 +2,7 @@ When checking ability score modifiers use the table below.
 
 You can edit the ability score modifiers in /proskillapi/ability-score-modifiers.yml
 
-Example: If the Dexterity ability score of the player's class is 16, then you would add +3 to the 1d20 [attack roll](attack-roll).
+Example: If the Dexterity ability score of the player's class is 16, then you would add +3 to the 1d20 [dice roll](dice-roll).
 
 Score | Modifier
 --- | ---
