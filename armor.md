@@ -14,6 +14,14 @@ Shields increase your armor class by +2.
 
 ## Armor Categories
 ### Light Armor
-
+## Simple Melee Weapons
+| Armor | Cost | Armor Class (AC) | Strength | Stealth | Weight
+| :---:  | :---: | :---: | :---: | :---:
+| Padded | 5 gp | 11 + Dex modifier | na | Disadvantage | 8 lb
+| Leather | 10 gp | 11 + Dex modifier | na | na | 10 lb
+| Studded Leather | 45 gp | 12 + Dex modifier | na | na | 10 lb
 ### Medium Armor
-### Heavy Armor
+| Armor | Cost | Armor Class (AC) | Strength | Stealth | Weight
+| :---:  | :---: | :---: | :---: | :---:
+| Padded | 5 gp | 11 + Dex modifier | na | Disadvantage | 8 lb
+### HePadded/'avy Armor
