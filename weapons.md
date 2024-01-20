@@ -4,7 +4,9 @@ You can format weapon [properties](properties) in the file `/prorpgitems/item_st
 
 When ProMCDungeonsAndDragons is detected on your server weapon properties will be added to ProRPGItems. ProRPGItems is required in order to use ProMCDungeonsAndDragons.
 
-Range is in minecraft blocks
+* Range is in minecraft [blocks](blocks).
+* Cost is based on the [economy](economy).
+* Weight is based on [encumbrance](encumbrance).
 
 ## Simple Melee Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
