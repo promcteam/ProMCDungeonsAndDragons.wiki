@@ -19,7 +19,7 @@ Ability scores are found in `/promcdungeonsanddragons/ability-scores.yml` Attrib
 * If your constitution changes your max [hit points](hit-points) will change accordingly
 
 ## Intelligence
-* Affects your [spell](spells) [attack rolls](attack-roll) with damage [spells](spells).
+* Affects your [spellcasting](spellcasting) [attack rolls](attack-roll) with damage [spells](spells).
 * When attacking with damage [spells](spells) your [spell](spells) damage is increased by your intelligence [ability score modifier](ability-score-modifier).
 * [Bards](Bards), [paladins](paladins), [sorcerers](sorcerers) and [warlocks](warlocks) use Charisma, instead of Intelligence for [spellcasting](spellcasting) [ability score modifier](ability-score-modifier) checks.
 
