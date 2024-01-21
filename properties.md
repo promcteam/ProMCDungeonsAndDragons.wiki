@@ -10,4 +10,8 @@
 * **Lance**: You have [disadvantage](disadvantage) if you use a Lance within 1 block of a [creature](creature).
 * **Thrown**: With this property you can throw the weapon to make a ranged attack. If it's a melee weapon, you would use the same ability score modifier for that [attack roll](attack-roll), which would be the strength ability score. Keep in mind that if it's a dagger with the finesse property you could use either Strength or Dexterity.
 * **Two-Handed**: Requires two hands when you attack with it.
-* **Versatile**: When you place this weapon in your off-hand slot it becomes a 2 handed weapon with +2 added to it's damage.
+* **Versatile**: In Dungeons and Dragons 5e, when you you use a weapon with the property versatile property it can be used as a two-handed weapon with increased damage. We decided that instead of using the versatile property we made 2 separate weapons for each weapon that would normally have the versatile property to simplify how these types of weapons are used.
+
+Special Properties
+* **Advantage** With this property positive circumstances are reflected when using the d20 [dice roll](dice-roll). A second d20 is rolled and the higher of the two scores are used.
+* **Disadvantage** With this property negative circumstances are reflected when using the d20 [dice roll](dice-roll). A second d20 is rolled and the lower of the two scores are used.
