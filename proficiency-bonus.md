@@ -29,6 +29,8 @@ Level | Proficiency Bonus
 
 ## Proficiency Items by Class
 The following table represents what items classes have proficiency in. Being proficient in an item gives you the proficiency bonus.
+
+Level | Proficiency Bonus
 --- | ---
 [Barbarian](class#barbarian) | shields, simple [weapons](weapons), martial [weapons](weapons)
 [Bard](class#bard) | light [armor](armor), musical instruments
