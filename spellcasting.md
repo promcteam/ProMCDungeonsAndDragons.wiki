@@ -6,6 +6,9 @@ The spells you can cast are based on your class.
 ## Upcasting
 You can use a higher tier [spell](spells) slot to cast a lower tier [spell](spells). You can never use a lower tier [spell](spells) slot to cast a higher tier [spell](spells)
 
+##Casting in Armor
+Casting in armor is not allowed if you are not proficient in the armor you are wearing when trying to cast.
+
 ## Known Spells
 Knowing a [spell](spells) doesn't mean that you'll be able to cast it.
 
