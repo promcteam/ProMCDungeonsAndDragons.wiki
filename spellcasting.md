@@ -10,4 +10,17 @@ Knowing a spell doesn't mean that you'll be able to cast it.
 ## Prepared Spells
 In order to cast some spells you will need to prepare them first. You prepare them by placing them into your spell casting slots. You can prepare your spells by using the command `/spells` and then clicking on the spells you would like to prepare. Alternatively, you can right click while holding your spell book to open the spell menu for preparing spells.
 
+## Note about spell tiers:
+Cantrips are the lowest types of spells you can cast and are always prepared. Cantrips can be used as often as you want based on certain conditions like cooldowns, material cost to cast, etc. Level 1 spells and higher have cooldowns and may require you to [rest](resting) before they can be used again.
+
 ## Spell Tiers (spell slots)
+* Cantrips
+* Level 1
+* Level 2
+* Level 3
+* Level 4
+* Level 5
+* Level 6
+* Level 7
+* Level 8
+* Level 9
