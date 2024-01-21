@@ -7,5 +7,5 @@ You can use a higher tier spell slot to cast a lower tier spell. You can never u
 ## Known Spells
 Knowing a spell doesn't mean that you'll be able to cast it.
 
-Prepared Spells
-In order to cast some spells you will need to prepare them first. You prepare them by placing them into your spell casting slots. You can prepare your spells by using teh command `/class skill` and then clicking on the skills you would like to prepare.
+## Prepared Spells
+In order to cast some spells you will need to prepare them first. You prepare them by placing them into your spell casting slots. You can prepare your spells by using the command `/spells` and then clicking on the spells you would like to prepare. Alternatively, you can right click while holding your spell book to open the spell menu for preparing spells.
