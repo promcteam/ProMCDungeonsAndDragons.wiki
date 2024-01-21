@@ -13,7 +13,9 @@ In order to cast some spells you will need to prepare them first. You prepare th
 ## Note about spell tiers:
 Cantrips are the lowest types of spells you can cast and are always prepared. Cantrips can be used as often as you want based on certain conditions like cooldowns, material cost to cast, etc. Level 1 spells and higher have cooldowns and may require you to [rest](resting) before they can be used again.
 
-## Spell Tiers (spell slots)
+The amount of spell slots for each tier is based on your [class](class) and [class](class) level.
+
+## Spell Tiers
 * Cantrips
 * Level 1
 * Level 2
