@@ -12,6 +12,6 @@
 * **Two-Handed**: Requires two hands when you attack with it.
 * **Versatile**: In Dungeons and Dragons 5e, when you you use a weapon with the property versatile property it can be used as a two-handed weapon with increased damage. We decided that instead of using the versatile property we made 2 separate weapons for each weapon that would normally have the versatile property to simplify how these types of weapons are used.
 
-Special Properties
+# Special Properties
 * **Advantage** With this property positive circumstances are reflected when using the d20 [dice roll](dice-roll). A second d20 is rolled and the higher of the two scores are used.
 * **Disadvantage** With this property negative circumstances are reflected when using the d20 [dice roll](dice-roll). A second d20 is rolled and the lower of the two scores are used.
