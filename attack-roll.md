@@ -7,4 +7,4 @@ The attack roll is what happens at the beginning of an attack. The math behind t
 4. Your [proficiency bonus](proficiency-bonus) is added to the 1d20 result.
 5. The total number from the 1d20 with any modifiers and bonuses is checked against the [creatures](creature) [armor class](armor-class).
 6. If the total number from step 5 is equal to or greater than the [armor class](armor-class) of the [creature](creature) that's being attacked, then the attack is allowed.
-7. If the attack is allowed to happen, then [weapon](weapons) damage is rolled based on the [weapon](weapons) or [spell](spells) type, plus the bonus from your [ability score modifier](ability-score-modifier) based on the type of weapon you are using.
+7. If the attack is allowed to happen, then [weapon](weapons) damage is rolled based on the [weapon](weapons) or [spell](spells) type, plus the bonus from your [ability score modifier](ability-score-modifier) based on the type of [weapon](weapons) you are using.
