@@ -2,7 +2,7 @@ The attack roll is what happens at the beginning of an attack. The math behind t
 
 **This is what happens each time you attack:**
 1. A [dice roll](dice-roll) of 1d20 is calculated.
-2. Any applicable [properties](property) are calculated.
+2. Any applicable [properties](properties) are calculated.
 3. Your [ability score modifier](ability-score-modifier) is added to the 1d20 result.
 4. Your [proficiency bonus](proficiency-bonus) is added to the 1d20 result.
 5. The total number from the 1d20 with any modifiers and bonuses is checked against the [creatures](creature) [armor class](armor-class).
