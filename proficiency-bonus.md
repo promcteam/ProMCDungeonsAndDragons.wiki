@@ -25,7 +25,7 @@ Level | Proficiency Bonus
 20 | +6
 
 ## Proficiency Items by Class
-The following table represents what items classes have proficiency in. Being proficient in an item gives you the proficiency bonus. Medium armor gives a max +2 bonus regardless of your class level. Monks and wizards are not proficient in any armor, which means if they are wearing armor they won't be able to cast spells.
+The following table represents what items classes have proficiency in. Being proficient in an item gives you the proficiency bonus. Medium armor gives a max +2 bonus regardless of your class level. Monks and wizards are not proficient in any armor, which means if they are wearing armor they won't be able to cast spells. Barbarians also don't have proficiency in any armor types, so if they wear armor they will gain the disadvantage property while wearing armor.
 Class | Proficiency Items
 --- | ---
 [Barbarian](class#barbarian) | shields, simple [weapons](weapons), martial [weapons](weapons)
