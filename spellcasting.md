@@ -9,3 +9,5 @@ Knowing a spell doesn't mean that you'll be able to cast it.
 
 ## Prepared Spells
 In order to cast some spells you will need to prepare them first. You prepare them by placing them into your spell casting slots. You can prepare your spells by using the command `/spells` and then clicking on the spells you would like to prepare. Alternatively, you can right click while holding your spell book to open the spell menu for preparing spells.
+
+## Spell Tiers (spell slots)
