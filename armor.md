@@ -28,3 +28,13 @@ Shields increase your armor class by +2.
 | Breastplate | 400 gp | 14 + Dex modifier (max 2) | na | na| 20 lb |
 | Half Plate | 750 gp | 15 + Dex modifier (max 2) | na | Disadvantage| 40 lb |
 ### Heavy Armor
+| Armor | Cost | Armor Class (AC) | Strength | Stealth | Weight | 
+| :---:  | :---: | :---: | :---: | :---: | :---: |
+| Ring Mail | 30 gp | 14 | na | Disadvantage | 40 lb | 
+| Chain Mail | 75 gp | 16 | 13 | Disadvantage | 55 lb |
+| Splint | 200 gp | 17 | 15 | Disadvantage | 60 lb |
+| Plate | 1500 gp | 18 | 15 | Disadvantage | 65 lb |
+### Shield
+| Armor | Cost | Armor Class (AC) | Strength | Stealth | Weight | 
+| :---:  | :---: | :---: | :---: | :---: | :---: |
+| Shield | 10 gp | +2 | na | na | 6 lb | 
