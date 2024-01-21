@@ -12,6 +12,11 @@ Knowing a [spell](spells) doesn't mean that you'll be able to cast it.
 ## Prepared Spells
 In order to cast some [spells](spells) you will need to prepare them first. You prepare them by placing them into your [spell](spells) casting slots. You can prepare your [spells](spells) by using the command `/spells` and then clicking on the [spells](spells) you would like to prepare. Alternatively, you can right click while holding your [spell](spells) book to open the [spell](spells) menu for preparing [spells](spells).
 
+## Concentration
+Some [spells](spells) can only be cast while maintaining concentration. When concentration is interrupted the [spell](spells) is no longer active and may go on cooldown before being able to cast again.
+
+Casting another [spell](spells) while already concentrating on a [spell](spells), taking damage or being killed will interrupt the concentration putting the [spell](spells) on cooldown.
+
 ## Note about spell tiers:
 Cantrips are the lowest types of [spells](spells) you can cast and are always prepared. Cantrips can be used as often as you want based on certain conditions like cooldowns, material cost to cast, etc. [Level](level) 1 [spells](spells) and higher have cooldowns and may require you to [rest](resting) before they can be used again.
 
