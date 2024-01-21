@@ -12,6 +12,15 @@ Your armor class is added together from all armor pieces including any armor cla
 ## Shields
 Shields increase your armor class by +2.
 
+## Equipping and Unequipping Armor
+The time it takes to put on and take off armor in seconds.
+| Armor Category | Equip | Unequip |
+| :---:  | :---: | :---: |
+| Light Armor | .83s | .83s | 
+| Medium Armor | 4.15s | .83s | 
+| Heavy Armor | 8.30s | 4.15s | 
+| Shield | 5s | 5s |
+
 ## Armor Categories
 ### Light Armor
 | Armor | Cost | Armor Class (AC) | Strength | Stealth | Weight |
