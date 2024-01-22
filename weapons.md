@@ -45,18 +45,17 @@ When ProMCDungeonsAndDragons is detected on your server weapon properties will b
 | Halberd | 20 gp | 1d10 slashing | 6 lb | heavy, reach, two-handed
 | Lance | 10 gp | 1d12 piercing | 6 lb | reach, lance
 | Longsword | 15 gp | 1d8 slashing | 3 lb | na
-| Longsword | 30 gp | 1d10 slashing | 6 lb | two-handed
+| Heavy Longsword | 30 gp | 1d10 slashing | 6 lb | two-handed
 | Maul | 10 gp | 2d6 slashing | 10 lb | heavy, two-handed
 | Morningstar | 15 gp | 1d8 piercing | 4 lb | na
 | Pike | 5 gp | 1d10 piercing | 18 lb | Heavy, reach, two-handed
 | Rapier | 25 gp | 1d8 piercing | 2 lb | Finesse
 | Scimitar | 25 gp | 1d6 piercing | 3 lb | Finesse, light
 | Shortsword | 10 gp | 1d6 piercing | 2 lb | Finesse, light
-| Shortsword | 10 gp | 1d6 piercing | 2 lb | Finesse, light
 | Trident | 5 gp | 1d6 piercing | 4 lb | Thrown (range 20/60)
 | War Pick | 5 gp | 1d8 piercing | 2 lb | na
 | Warhammer | 15 gp | 1d8 bludgeoning | 2 lb | na
-| Warhammer | 30 gp | 1d10 bludgeoning | 4 lb | two-handed
+| Heavy Warhammer | 30 gp | 1d10 bludgeoning | 4 lb | two-handed
 | Whip | 2 gp | 1d4 slashing | 4 lb | Finesse, reach
 
 
