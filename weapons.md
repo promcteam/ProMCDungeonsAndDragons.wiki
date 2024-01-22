@@ -23,7 +23,7 @@ When ProMCDungeonsAndDragons is detected on your server weapon properties will b
 | Heavy Quarterstaff | 4 sp | 1d8 bludgeoning | 5 lb | two-handed
 | Sickle | 1 gp | 1d4 slashing | 2 lb | light
 | Spear | 1 gp | 1d6 piercing | 3 lb | thrown (range 6/20)
-| Spear | 2 gp | 1d8 piercing | 4 lb | thrown (range 6/20), two-handed
+| Heavy Spear | 2 gp | 1d8 piercing | 4 lb | thrown (range 6/20), two-handed
 
 ## Simple Ranged Weapons
 | Weapon | Cost | Damage | Weight | [Properties](properties)
