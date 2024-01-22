@@ -21,7 +21,7 @@ When ProMCDungeonsAndDragons is detected on your server weapon properties will b
 | Mace | 5 gp | 1d6 bludgeoning | 4 lb | na
 | Quarterstaff | 2 sp | 1d6 bludgeoning | 4 lb | na
 | Heavy Quarterstaff | 4 sp | 1d8 bludgeoning | 5 lb | two-handed
-| Sickle | 1 gp | 1d4 slashing | 2 lb | light
+| Sickle/Hoe | 1 gp | 1d4 slashing | 2 lb | light
 | Spear | 1 gp | 1d6 piercing | 3 lb | thrown (range 6/20)
 | Heavy Spear | 2 gp | 1d8 piercing | 4 lb | thrown (range 6/20), two-handed
 
